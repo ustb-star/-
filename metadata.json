@@ -1,0 +1,5 @@
+{
+  "name": "客户规则管理器",
+  "description": "基于发件人、主题和正文关键词识别委托客户的规则管理系统。",
+  "requestFramePermissions": []
+}
